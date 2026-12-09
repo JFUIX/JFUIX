@@ -1,11 +1,11 @@
 {
   "metric": "GitHub-detected source bytes",
   "languages": {
-    "HTML": 1647519,
-    "JavaScript": 443054,
-    "CSS": 197150,
+    "HTML": 1654198,
+    "JavaScript": 443743,
+    "CSS": 210035,
     "PLpgSQL": 48797,
-    "TypeScript": 19657,
+    "TypeScript": 19984,
     "Dockerfile": 367,
     "Batchfile": 292
   }
