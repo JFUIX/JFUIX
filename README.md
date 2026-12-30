@@ -20,7 +20,7 @@ SaaS · Product Engineering · Web Experiences · Business Automation
 
 A digital agency website and portfolio bringing web experiences, AI automation and creative branding together.
 
-[Visit site](https://artiosis.com/) · [Source repository](https://github.com/JFUIX/Artiosis)
+[Live website](https://artiosis.com/) · [Source repository](https://github.com/JFUIX/Artiosis)
 
 <img src="https://raw.githubusercontent.com/JFUIX/Artiosis/main/screenshots/artiosis-01-hero-services.webp" width="100%" alt="Artiosis homepage hero and services showcase">
 
@@ -32,7 +32,7 @@ A digital agency website and portfolio bringing web experiences, AI automation a
 
 A founder self-assessment and practical business-support platform with actionable next steps, guided briefs, private progress features and consent-based collaboration.
 
-[Visit site](https://jfuix.github.io/FounderDNA/) · [Source repository](https://github.com/JFUIX/FounderDNA)
+[Live website](https://jfuix.github.io/FounderDNA/) · [Take the assessment](https://jfuix.github.io/FounderDNA/assessment.html) · [Source repository](https://github.com/JFUIX/FounderDNA)
 
 <img src="https://raw.githubusercontent.com/JFUIX/FounderDNA/main/Screenshots/screenshot-half.png" width="100%" alt="FounderDNA founder assessment and business support homepage">
 
@@ -42,8 +42,8 @@ A founder self-assessment and practical business-support platform with actionabl
 
 An owner-operated, multi-tenant SaaS for water distribution and refill businesses, covering customer accounts, deliveries, shop refills, worker settlement, inventory, reporting and subscription administration.
 
-- [Detailed edition — source](https://github.com/JFUIX/WaterOp-DMS)
-- [Lite edition — source](https://github.com/JFUIX/WaterOp-DMS-Lite)
+- **Detailed:** [Source repository](https://github.com/JFUIX/WaterOp-DMS) · Public app URL pending verified Cloudflare deployment.
+- **Lite:** [Source repository](https://github.com/JFUIX/WaterOp-DMS-Lite) · Public app URL pending verified Cloudflare deployment.
 
 ### 4. TrainerX.io | Gym Management · In development
 
@@ -51,7 +51,7 @@ An owner-operated, multi-tenant SaaS for water distribution and refill businesse
 
 A gym management application covering memberships, attendance, billing records, staff operations, reporting and administrative workflows.
 
-[Source repository](https://github.com/JFUIX/TrainerX.io)
+[Open TrainerX app](https://trainerx-app-production.up.railway.app/) · [Source repository](https://github.com/JFUIX/TrainerX.io)
 
 <img src="./assets/trainerx-reference.svg" width="100%" alt="goJim dashboard showing memberships, gym capacity and monthly revenue">
 
@@ -61,7 +61,7 @@ A gym management application covering memberships, attendance, billing records, 
 
 A responsive editorial portfolio presenting social media marketing, paid advertising, SEO, selected work and a contact journey.
 
-[Visit site](https://jfuix.github.io/SJPortfolio/) · [Source repository](https://github.com/JFUIX/SJPortfolio)
+[Live website](https://jfuix.github.io/SJPortfolio/) · [Source repository](https://github.com/JFUIX/SJPortfolio)
 
 <img src="https://raw.githubusercontent.com/JFUIX/SJPortfolio/main/screenshots/portfolio-preview.png" width="100%" alt="SJPortfolio digital marketing portfolio preview">
 
