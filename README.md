@@ -49,9 +49,9 @@ An owner-operated, multi-tenant SaaS for water distribution and refill businesse
 
 **A self-hostable platform for modern gym operations.**
 
-A gym management application covering memberships, attendance, billing records, staff operations, reporting and administrative workflows.
+A gym management application covering memberships, attendance, billing records, staff operations, reporting and administrative workflows. The public preview uses sample data; the production service is offline.
 
-[Open TrainerX app](https://trainerx-app-production.up.railway.app/) · [Source repository](https://github.com/JFUIX/TrainerX.io)
+[Interactive website demo](https://jfuix.github.io/TrainerX.io/?v=e1c48946) · [Source repository](https://github.com/JFUIX/TrainerX.io)
 
 <img src="./assets/trainerx-reference.svg" width="100%" alt="goJim dashboard showing memberships, gym capacity and monthly revenue">
 
