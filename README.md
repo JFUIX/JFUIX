@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/ocean-harmony-hero.svg" width="100%" alt="Jaffery - Ocean Harmony inspired dark hero">
+<img src="./assets/hero.svg" width="100%" alt="Jaffery">
 
 # · Technology Entrepreneur & Product Builder
 
