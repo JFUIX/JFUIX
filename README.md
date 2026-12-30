@@ -2,122 +2,71 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Jaffery">
 
-<br><br>
+# Jaffery · Software & Digital Product Builder
 
-**Building digital experiences for startups and growing brands.**
+**Building practical digital products, business systems and web experiences.**
 
-*Turning business ambitions into experiences.*
-
-<br><br>
-
-<img height="170" src="https://streak-stats.demolab.com/?user=JFUIX&hide_border=false&border_radius=12&background=11141a&border=2a2f3a&stroke=2a2f3a&ring=7ee787&fire=7ee787&currStreakNum=ffffff&currStreakLabel=7ee787&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&v=2" alt="GitHub Streak">
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/JFUIX/JFUIX/main/profile-3d-contrib/profile-night-view.svg?languages=20261109-2" width="100%" alt="3D contribution graph with HTML, JavaScript, TypeScript, and CSS language breakdown">
-<br><br>
-
-<img src="https://ghchart.rshah.org/7ee787/JFUIX" width="100%" alt="Contribution Graph">
+Product development · SaaS · Web engineering · Automation · Digital experiences
 
 </div>
 
-## Selected Projects
+---
 
-### 1. FounderDNA | Founder Assessment & Business Support
+## Selected work
 
-**Understand your strengths. Find your gaps. Build what comes next.**
+Projects below are selected for relevance and substance. A repository link confirms the source is present; it does not, by itself, imply that a public deployment is live or production-ready.
 
-A founder self-assessment and business-support platform with practical next steps, private progress dashboards, action plans, weekly reflections, guided briefs, and moderated community milestones. Supabase powers email-link sign-in and owner-scoped data access, with explicit consent for introductions and public sharing.
+### Water Operations — Water Distribution Management
 
-[Live website](https://jfuix.github.io/FounderDNA/) · [Take the assessment](https://jfuix.github.io/FounderDNA/assessment.html) · [Repository](https://github.com/JFUIX/FounderDNA)
+An owner-operated, multi-tenant SaaS for water distribution and refill businesses. Covers customer accounts, deliveries, shop refills, worker settlement, inventory, reporting and subscription administration.
 
-<a href="https://jfuix.github.io/FounderDNA/">
-  <img src="https://raw.githubusercontent.com/JFUIX/FounderDNA/main/Screenshots/screenshot-half.png" width="100%" alt="FounderDNA homepage with a dark red founder-community hero, self-assessment introduction, and links to practical business support">
-</a>
+- [Detailed edition — source](https://github.com/JFUIX/WaterOp-DMS)
+- [Lite edition — source](https://github.com/JFUIX/WaterOp-DMS-Lite)
 
-Built with **HTML, CSS, JavaScript, and Supabase** · Hosted on **GitHub Pages**.
+**Release status:** Deployment and production authentication require independent verification. The repositories are intentionally isolated from the previous production project and database. Do not treat the local mock-identity preview as production authentication.
 
-### 2. Artiosis | Creative Technology Agency
+### Artiosis — Creative Technology Agency
 
-**Turning ambitious ideas into digital experiences.**
+A digital agency website and portfolio bringing web experiences, AI automation and creative branding together. The repository includes the website source, portfolio generation, SEO implementation and deployment documentation.
 
-[Live website](https://artiosis.com/) · [Portfolio](https://artiosis.com/work.html) · [Repository](https://github.com/JFUIX/Artiosis)
+- [Live domain](https://artiosis.com/) — availability not independently verified in this profile update.
+- [Source repository](https://github.com/JFUIX/Artiosis)
 
-<a href="https://artiosis.com/">
-  <img src="https://raw.githubusercontent.com/JFUIX/Artiosis/main/screenshots/artiosis-01-hero-services.webp?v=final-20261109" width="100%" alt="Artiosis homepage hero and interactive services">
-</a>
+### FounderDNA — Founder Assessment & Business Support
 
-<a href="https://artiosis.com/#contact">
-  <img src="https://raw.githubusercontent.com/JFUIX/Artiosis/main/screenshots/artiosis-02-contact-inquiry.webp?v=final-20261109" width="100%" alt="Artiosis contact cards and project inquiry section">
-</a>
+A founder self-assessment and practical business-support platform with guided briefs, private progress features and consent-based collaboration.
 
-Built with **Next.js, React, TypeScript, HTML, CSS, and JavaScript** ·
+- [Source repository](https://github.com/JFUIX/FounderDNA)
+- [Project documentation](https://github.com/JFUIX/FounderDNA#readme)
 
-### 3. SJPortfolio | Digital Marketing Portfolio
+**Release status:** The repository documents a public assessment experience and optional Supabase-backed features. Authenticated production flows and privacy controls still require live environment testing.
 
-**Creative strategy, paid campaigns, and measurable digital marketing.**
+### TrainerX.io — Gym Management
 
-A responsive editorial portfolio presenting social media marketing, paid advertising, SEO, campaign work, and a clear contact journey.
+A self-hostable gym-management application covering memberships, attendance, billing records, staff operations and reporting.
 
-[Live website](https://jfuix.github.io/SJPortfolio/) · [Repository](https://github.com/JFUIX/SJPortfolio)
+- [Source repository](https://github.com/JFUIX/TrainerX.io)
 
-<a href="https://jfuix.github.io/SJPortfolio/">
-  <img src="https://raw.githubusercontent.com/JFUIX/SJPortfolio/main/screenshots/portfolio-preview.png" width="100%" alt="SJPortfolio digital marketing portfolio screenshot without portrait">
-</a>
+**Release status:** Development / self-hosted. The repository explicitly advises against public production use until the documented security and operational requirements are satisfied.
 
+### Selected client and portfolio work
 
-### 4. Ad Campaign Assistant
+- [SJPortfolio](https://github.com/JFUIX/SJPortfolio) — responsive digital marketing portfolio.
+- [Electrical Lighting Co.](https://github.com/JFUIX/ElectricalLightingCo.) — storefront interface concept; not a live retailer checkout.
 
-<a href="https://github.com/JFUIX/adcampaign-assistant">
-  <img src="https://raw.githubusercontent.com/JFUIX/adcampaign-assistant/main/screenshot/data-review.svg.png" width="100%" alt="Ad Campaign Assistant campaign review">
-</a>
+---
 
-An AI-assisted marketing tool for campaign ideation, creative angles, headline generation, testing checklists, and reviewing campaign performance screenshots.
+## Engineering approach
 
-[Live demo](https://jfuix.github.io/adcampaign-assistant/) · [Repository](https://github.com/JFUIX/adcampaign-assistant)
+- Preserve data and existing behavior when changing live systems.
+- Separate prototypes, development environments and production deployments.
+- Document setup, environment configuration, security boundaries and operational risks.
+- Verify user-facing behavior rather than treating a successful build as proof of a working product.
 
-<img src="https://raw.githubusercontent.com/JFUIX/adcampaign-assistant/main/screenshot/campaign-planner.svg.png" width="100%" alt="Ad Campaign Assistant campaign planner">
+## Contact
 
-### 5. Gain Shred Gym
+For project enquiries and collaborations, connect through [Artiosis](https://artiosis.com/).
 
-<a href="https://github.com/JFUIX/Gainshred">
-  <img src="https://raw.githubusercontent.com/JFUIX/Gainshred/main/assets/banner.png" width="100%" alt="Gain Shred Gym website banner">
-</a>
+---
 
-<img src="https://raw.githubusercontent.com/JFUIX/Gainshred/main/assets/bmi.png" width="100%" alt="Gain Shred BMI calculator preview">
-
-A gym website concept featuring membership information and an interactive BMI calculator.
-
-[Live demo](https://jfuix.github.io/Gainshred/) · [Repository](https://github.com/JFUIX/Gainshred)
-
-### 6. Electrical Lighting Co.
-
-<img src="https://raw.githubusercontent.com/JFUIX/ElectricalLightingCo./main/screenshots/electrical-lighting-shop-demo.gif" width="100%" alt="Electrical Lighting Co. animated website interaction walkthrough">
-
-A responsive electrical and lighting storefront demo featuring an interactive lighting showcase, searchable product catalogue, and client-side shopping basket.
-
-[Repository](https://github.com/JFUIX/ElectricalLightingCo.)
-
-### 7. CrumbleCookies by Tim
-
-<a href="https://github.com/JFUIX/CrumbleCookiesbyTim">
-  <img src="https://raw.githubusercontent.com/JFUIX/CrumbleCookiesbyTim/main/screenshots/hero.png" width="100%" alt="CrumbleCookies by Tim website hero">
-</a>
-
-A dark, dreamy bakery website concept showcasing a distinctive visual identity and an online ordering experience.
-
-[Live demo](https://jfuix.github.io/CrumbleCookiesbyTim/) · [Repository](https://github.com/JFUIX/CrumbleCookiesbyTim)
-
-<img src="https://raw.githubusercontent.com/JFUIX/CrumbleCookiesbyTim/main/screenshots/desktop-order.png" width="100%" alt="CrumbleCookies by Tim order section">
-
-### 8. The Shane Foundation
-
-<a href="https://github.com/JFUIX/TSF">
-  <img src="https://raw.githubusercontent.com/JFUIX/TSF/main/screenshot/hero.png" width="100%" alt="The Shane Foundation nonprofit homepage redesign">
-</a>
-
-An editorial-style nonprofit homepage redesign concept focused on blood-clot awareness, accessible information, research, and donation pathways. Demonstrates responsive front-end development and a strong visual direction.
-
-[Live demo](https://jfuix.github.io/TSF/) · [Repository](https://github.com/JFUIX/TSF)
-
-
+<sub>Maintained by [@JFUIX](https://github.com/JFUIX). Project status is stated conservatively; deployment claims are only made after live verification.</sub>
