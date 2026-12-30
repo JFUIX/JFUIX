@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Jaffery">
 
-# Jaffery · Technology Entrepreneur & Product Builder
+# · Technology Entrepreneur & Product Builder
 
 **Building digital products, business systems and thoughtful web experiences.**
 
