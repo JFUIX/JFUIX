@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Jaffery">
+<img src="./assets/ocean-harmony-hero.svg" width="100%" alt="Jaffery - Ocean Harmony inspired dark hero">
 
 # · Technology Entrepreneur & Product Builder
 
@@ -85,7 +85,7 @@ A responsive storefront concept featuring an interactive lighting showcase, sear
 
 ## GitHub Activity
 
-<img src="https://ghchart.rshah.org/7ee787/JFUIX" width="100%" alt="GitHub contribution activity">
+<img src="./assets/github-activity-dark.svg" width="100%" alt="GitHub activity in a dark ocean-inspired theme">
 
 ## Connect
 
