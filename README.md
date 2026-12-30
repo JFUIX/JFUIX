@@ -2,71 +2,87 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Jaffery">
 
-# Jaffery · Software & Digital Product Builder
+# Jaffery
 
-**Building practical digital products, business systems and web experiences.**
+### Technology Entrepreneur · Software & Digital Product Builder
 
-Product development · SaaS · Web engineering · Automation · Digital experiences
+I build digital products and business systems that turn practical problems into useful, well-crafted experiences.
+
+**SaaS · Product Engineering · Web Experiences · Business Automation**
 
 </div>
 
 ---
 
-## Selected work
+## Selected products
 
-Projects below are selected for relevance and substance. A repository link confirms the source is present; it does not, by itself, imply that a public deployment is live or production-ready.
+A focused selection of product work. Each project is labelled conservatively: source availability is not the same as a verified production release.
 
-### Water Operations — Water Distribution Management
+### Water Operations
+**Water distribution management · Detailed and Lite editions**
 
-An owner-operated, multi-tenant SaaS for water distribution and refill businesses. Covers customer accounts, deliveries, shop refills, worker settlement, inventory, reporting and subscription administration.
+An owner-operated management platform for water distribution and refill businesses, covering customer accounts, deliveries, inventory, worker settlement, reporting and subscription administration.
 
-- [Detailed edition — source](https://github.com/JFUIX/WaterOp-DMS)
-- [Lite edition — source](https://github.com/JFUIX/WaterOp-DMS-Lite)
+| Detailed | Lite |
+|---|---|
+| [Source repository](https://github.com/JFUIX/WaterOp-DMS) | [Source repository](https://github.com/JFUIX/WaterOp-DMS-Lite) |
 
-**Release status:** Deployment and production authentication require independent verification. The repositories are intentionally isolated from the previous production project and database. Do not treat the local mock-identity preview as production authentication.
+**Status:** Development / isolated deployment preparation. These repositories are intentionally separate from the earlier production project and database. Local mock identity is not production authentication. Public deployment and Google sign-in must be verified independently before being presented as live.
 
-### Artiosis — Creative Technology Agency
+### Artiosis
+**Creative technology agency · Website and portfolio**
 
-A digital agency website and portfolio bringing web experiences, AI automation and creative branding together. The repository includes the website source, portfolio generation, SEO implementation and deployment documentation.
+A digital agency experience bringing web experiences, AI automation and creative branding together.
 
-- [Live domain](https://artiosis.com/) — availability not independently verified in this profile update.
-- [Source repository](https://github.com/JFUIX/Artiosis)
+[Website](https://artiosis.com/) · [Source repository](https://github.com/JFUIX/Artiosis)
 
-### FounderDNA — Founder Assessment & Business Support
+<img src="https://raw.githubusercontent.com/JFUIX/Artiosis/main/screenshots/artiosis-01-hero-services.webp" width="100%" alt="Artiosis website hero and services showcase">
 
-A founder self-assessment and practical business-support platform with guided briefs, private progress features and consent-based collaboration.
+### FounderDNA
+**Founder assessment and business support**
 
-- [Source repository](https://github.com/JFUIX/FounderDNA)
-- [Project documentation](https://github.com/JFUIX/FounderDNA#readme)
+A founder self-assessment experience with practical next steps, guided briefs, private progress features and consent-based collaboration.
 
-**Release status:** The repository documents a public assessment experience and optional Supabase-backed features. Authenticated production flows and privacy controls still require live environment testing.
+[Source repository](https://github.com/JFUIX/FounderDNA)
 
-### TrainerX.io — Gym Management
+<img src="https://raw.githubusercontent.com/JFUIX/FounderDNA/main/Screenshots/screenshot-half.png" width="100%" alt="FounderDNA founder assessment and business support homepage">
 
-A self-hostable gym-management application covering memberships, attendance, billing records, staff operations and reporting.
+**Status:** Public assessment source is documented. Authenticated production flows and privacy controls require live environment testing.
 
-- [Source repository](https://github.com/JFUIX/TrainerX.io)
+### TrainerX.io
+**Gym management · Self-hosted application**
 
-**Release status:** Development / self-hosted. The repository explicitly advises against public production use until the documented security and operational requirements are satisfied.
+A gym operations system covering memberships, attendance, billing records, staff operations and reporting.
 
-### Selected client and portfolio work
+[Source repository](https://github.com/JFUIX/TrainerX.io)
 
-- [SJPortfolio](https://github.com/JFUIX/SJPortfolio) — responsive digital marketing portfolio.
-- [Electrical Lighting Co.](https://github.com/JFUIX/ElectricalLightingCo.) — storefront interface concept; not a live retailer checkout.
-
----
-
-## Engineering approach
-
-- Preserve data and existing behavior when changing live systems.
-- Separate prototypes, development environments and production deployments.
-- Document setup, environment configuration, security boundaries and operational risks.
-- Verify user-facing behavior rather than treating a successful build as proof of a working product.
-
-## Contact
-
-For project enquiries and collaborations, connect through [Artiosis](https://artiosis.com/).
+**Status:** Development / self-hosted. Not represented as production-ready; consult the repository's deployment and security notes before use.
 
 ---
 
-<sub>Maintained by [@JFUIX](https://github.com/JFUIX). Project status is stated conservatively; deployment claims are only made after live verification.</sub>
+## Selected interface and client work
+
+- **SJPortfolio** — responsive digital marketing portfolio. [Source](https://github.com/JFUIX/SJPortfolio)
+- **Electrical Lighting Co.** — storefront interface concept, not a live retailer checkout. [Source](https://github.com/JFUIX/ElectricalLightingCo.)
+
+---
+
+## How I build
+
+- Start with the real user and business problem.
+- Keep interfaces focused, responsive and accessible.
+- Treat authentication, privacy, backups and data integrity as product requirements.
+- Separate prototypes, development environments and production systems.
+- Verify deployed behavior before calling a feature complete.
+
+## GitHub activity
+
+<img src="https://ghchart.rshah.org/7ee787/JFUIX" width="100%" alt="GitHub contribution activity">
+
+## Connect
+
+For professional or project enquiries, [email me](mailto:business.jaffery@gmail.com).
+
+---
+
+<sub>Built and maintained by [@JFUIX](https://github.com/JFUIX).</sub>
